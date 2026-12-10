@@ -1,0 +1,12 @@
+.envrc
+.venv/
+.temporal/
+__pycache__/
+*.pyc
+
+# Demo output: notebooks the agents write at runtime
+notebooks/*
+!notebooks/.gitkeep
+
+# Temporal dev server history files (start-dev --db-filename)
+*.sql
